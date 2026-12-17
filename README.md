@@ -16,14 +16,13 @@ docker compose up --build -d
 ```
 ทดสอบที่ http://localhost:8000/?msg=hello
 
-![ผล GET](images/001.png)
+![ผลเริ่มต้น](images/001.png)
 
-เมื่อส่ง `msg=hello` ผ่าน URL หน้าเว็บแสดงคำว่า hello
+ขั้นแรก server ตอบกลับข้อความ Hello, Docker!
 
-![ผล POST](images/002.png)
+![ผล GET](images/002.png)
 
-ไฟล์ `client.py` ใช้ไลบรารี `requests` ส่งคำขอแบบ GET และ POST ไปยัง server
-
+หลังปรับโค้ด เมื่อส่ง `msg=hello` ผ่าน URL หน้าเว็บแสดงคำว่า hello
 ## แบบฝึกหัดที่ 2: UDP Client และ Server
 
 ```bash
@@ -31,9 +30,9 @@ cd udp-communication
 docker compose up --build
 ```
 
-![ผล UDP](images/003.png)
+![ผล POST](images/004.png)
 
-Client ส่งข้อความไปยัง Server ที่พอร์ต 8080 และได้รับคำตอบ Received your message! โดย UDP ไม่ต้องสร้างการเชื่อมต่อก่อนส่ง
+ไฟล์ `client.py` ใช้ไลบรารี `requests` ส่งคำขอแบบ GET และ POST ไปยัง server
 
 ## โจทย์เพิ่มเติม: Flask Web App
 เว็บฟอร์มรับข้อความด้วย POST แสดงผล และบันทึกลง `log.txt`
