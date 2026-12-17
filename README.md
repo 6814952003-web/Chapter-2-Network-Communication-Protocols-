@@ -30,6 +30,11 @@ cd udp-communication
 docker compose up --build
 ```
 
+![ผล POST](images/003.png)
+
+Client ส่งข้อความไปยัง Server ที่พอร์ต 8080 และได้รับคำตอบ Received your message! โดย UDP ไม่ต้องสร้างการเชื่อมต่อก่อนส่ง
+
+
 ![ผล POST](images/004.png)
 
 ไฟล์ `client.py` ใช้ไลบรารี `requests` ส่งคำขอแบบ GET และ POST ไปยัง server
